@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RegretSSS/a2a-mailbox",
+  "description": "Cross-CLI agent mailbox for CC/Codex/Pi/ZCode/DSH: 5-channel delivery + federation",
+  "version": "0.2.2",
+  "title": "a2a-mailbox",
+  "repository": {
+    "url": "https://github.com/RegretSSS/a2a-mailbox",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/RegretSSS/a2a-mailbox",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/RegretSSS/a2a-mailbox/releases/download/v0.2.2/a2a-mailbox.mcpb",
+      "fileSha256": "e09dd1189f27c5d7c6c386343d6a703241c58ca03159977c115a97e2117ceb1e",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
